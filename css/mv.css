@@ -1,0 +1,93 @@
+:root {
+  --color_main: #6699CC;
+  --color_sub: linear-gradient(90deg, #b39855 0%, #fff9e6 50%, #b39855 100%);
+  --text_black: #222;
+  --text_white: #fff;
+}
+.mv-container{
+    height: 100%;
+    width: 100%;
+    position: relative;
+}
+
+.mv-title {
+    z-index: 50;
+    position: absolute;
+    bottom: 10%;
+    right: 40px;
+    font-size: 48px;
+    color: var(--text_white);
+    font-weight: bold;
+    -webkit-text-stroke: 6px var(--text_black);
+    paint-order: stroke fill;
+    @media (min-width: 767px) {
+        font-size: 80px;
+    }
+}
+
+.mv-text {
+    z-index: 100;
+    position: absolute;
+    top: 5%;
+    left: 3%;
+    -ms-writing-mode: tb-rl;
+    writing-mode: vertical-rl;
+    color: var(--text_white);
+    text-shadow:  1px 1px 2px var(--color_main);
+    font-size: 20px;
+    font-weight: bold;
+}
+
+.mv-image {
+    border-radius: 20px;
+    position: absolute;
+    top: 0;
+    left: 0;
+    bottom: 0;
+    right: 0;
+    opacity: 0;
+    background-size: cover;
+    background-position: center center;
+    
+    animation: image-switch-animation 9s infinite;
+}
+
+.src1 {
+    background-image: url(../img/mv1.jpg);
+}
+.src2 {
+    background-image: url(../img/mv2.jpg);
+}
+.src3 {
+    background-image: url(../img/mv3.jpg);
+}
+/* .src4 {
+  background-image: url(https://github.com/ohtasoji/sample-app/assets/16428443/389faaf0-cfdb-47c9-93a7-df0876e15682);
+}
+.src5 {
+  background-image: url(https://github.com/ohtasoji/sample-app/assets/16428443/653d2463-7c13-46d6-be2a-f39432da262c);
+} */
+
+@keyframes image-switch-animation {
+  0% { opacity: 0; }
+  10% { opacity: 1; }
+  30% { opacity: 1; }
+  40% { opacity: 0; }
+  100% { opacity: 0; }
+}
+
+.mv-image:nth-of-type(1) {
+    animation-delay: 0s;
+}
+.mv-image:nth-of-type(2) {
+    animation-delay: 3s;
+}
+.mv-image:nth-of-type(3) {
+    animation-delay: 6s;
+}
+/* .image:nth-of-type(4) {
+  animation-delay: 9s;
+}
+.image:nth-of-type(5) {
+  animation-delay: 12s;
+} */

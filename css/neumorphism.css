@@ -1,0 +1,27 @@
+.neumorphism {
+    box-shadow:  6px 6px 12px #333,
+                -6px -6px 12px #fff;
+}
+.neumorphism-md {
+    box-shadow:  12px 12px 22px #333,
+                -12px -12px 22px #fff;
+}
+
+/* inset */
+.inset {
+    box-shadow: inset 6px 6px 12px #616161,
+                inset -6px -6px 12px #fff;
+}
+
+.new {
+    border-radius: 20px;
+    background: #cccccc;
+    box-shadow:  26px 26px 48px #a5a5a5,
+                -26px -26px 48px #f3f3f3;
+    }
+.new1 {
+    border-radius: 20px;
+    background: #cccccc;
+    box-shadow: inset 26px 26px 48px #a5a5a5,
+                inset -26px -26px 48px #f3f3f3;
+}
